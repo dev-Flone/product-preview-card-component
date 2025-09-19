@@ -1,0 +1,125 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border: none;
+  text-decoration: none;
+  list-style: none;
+}
+
+:root {
+  --color-green-thin: hsl(158, 36%, 37%);
+  --color-green-bold: hsl(158, 42%, 18%);
+  --color-black: hsl(212, 21%, 14%);
+  --color-gray: hsl(228, 12%, 48%);
+  --color-cream: hsl(30, 38%, 92%);
+  --color-white: hsl(0, 0%, 100%);
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  background-color: var(--color-cream);
+}
+
+#desktop {
+  display: none;
+  width: 100%;
+  border-radius: 1rem 0 0 1rem;
+}
+
+.main-container {
+  height: 100vh;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.hero {
+  margin: auto 0;
+  height: 725px;
+  border-radius: 1rem;
+  width: 375px;
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+}
+.hero #mobile {
+  width: 100%;
+  border-radius: 1rem 1rem 0 0;
+}
+.hero .content {
+  padding: 1.5rem;
+}
+.hero .content .content-list {
+  margin-bottom: 1rem;
+}
+.hero .content .content-list h2 {
+  color: var(--color-gray);
+  font-weight: 500;
+  letter-spacing: 0.5rem;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+.hero .content .content-list h1 {
+  font-family: "Fraunches", serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.hero .content .content-list p {
+  color: var(--color-gray);
+  line-height: 1.5rem;
+}
+.hero .content .content-list button {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0.7rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  background-color: var(--color-green-thin);
+  color: var(--color-white);
+}
+.hero .content .content-list button:hover {
+  background-color: var(--color-green-bold);
+  cursor: pointer;
+}
+.hero .content .price {
+  display: flex;
+  gap: 1rem;
+}
+.hero .content .price p:first-child {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: "Fraunches", serif;
+  color: var(--color-green-thin);
+}
+.hero .content .price p:last-child {
+  text-decoration: line-through;
+  font-size: 1rem;
+}
+
+/* Media Queries */
+@media (min-width: 48rem) {
+  .hero {
+    transform: scale(1.5);
+    margin: auto 0;
+    height: 24rem;
+    width: 40rem;
+    flex-direction: row;
+  }
+  .hero .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .hero .content .content-list:last-child {
+    margin-bottom: 0;
+  }
+  .hero #mobile {
+    display: none;
+  }
+  .hero #desktop {
+    display: block;
+  }
+}/*# sourceMappingURL=style.css.map */
